@@ -20,7 +20,7 @@ if nargin < 4
 end
 
 colorMatrix = zeros(2*n,3);
-
+k=52;
 for i = 1:numel(c1)
     colorMatrix(1:n,i) = linspace(c1(i),c2(i),n);
     colorMatrix(n+1:end,i) = linspace(c2(i),c3(i),n);
