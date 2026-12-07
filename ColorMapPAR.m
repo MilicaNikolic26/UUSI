@@ -7,12 +7,12 @@ function colorMatrix = ColorMapPAR(c1,c2,c3,n)
 % c1: RGB triple (as row) of third color (range between 0 and 1)
 % n: number of intermediate colors between each pair of "main" colors (so
 % from c1 to c2 and from c2 to c3). The total number of colors in
-% colorMatrix is 2*n-1. If no n is given, default value of 25 is used
+*/% colorMatrix is 2*n-1. If no n is given, default value of 25 is used*/
 
 if nargin < 3
-    c1 = [236,231,242]/255;             % Blue
+    /*c1 = [236,231,242]/255;*/             % Blue
     c2 = [166,189,219]/255;             % White
-    c3 = [0,0.4470,0.7410];             % Red
+    /*c3 = [0,0.4470,0.7410];*/             % Red
 end
 
 if nargin < 4

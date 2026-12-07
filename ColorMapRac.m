@@ -11,15 +11,15 @@ function colorMatrix = ColorMapRac(c1,c2,c3,n)
 
 % Demonstriranje izmena
 
-if nargin < 3
+/*if nargin < 3
     c1 = [239,237,245]/255;             % Blue
     c2 = [188,189,220]/255;             % White
     c3 = [0.4940,0.1840,0.5560];        % Red
-end
+end*/
 
-if nargin < 4
+/*if nargin < 4
     n=25;
-end
+end*/
 
 colorMatrix = zeros(2*n,3);
 
