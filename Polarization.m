@@ -6,7 +6,7 @@ close all
 Dm = 0.1;           % Membrane diffusion coefficient, [micrometer^2/s]
 Dc = 10;            % Cytosolic diffusion coefficient, [micrometer^2/s]
 n = 4;              % Hill coefficient of inhibition responses, [-]
-% Integration-1
+% AP-3
 %% Parameters Cdc42
 Ic = 0.5;           % Cdc42 activation input rate, [microM/s]
 delta_C = 1;        % Decay rate of activated Cdc42, [1/s]
