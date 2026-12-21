@@ -303,6 +303,7 @@ Pun(:,1)=1;           % [microM]
 Sc(:,1)=0.6;          % [microM]
 Sun(:,1)=1;           % [microM]
 
+ % Unit test - Testiranje strane aktivacije
  for i=1:length(x)
      % Activation at left side
      if l==1
